@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get a Free Quote | Uptime Moving & Co.</title>
+<meta name="description" content="Request a free moving quote for Ottawa & Gatineau. Loading, unloading, packing and more.">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="logo.jpg" alt="Uptime Moving & Co.">
+      <div class="nav-logo-text">UPTIME MOVING<span>Moving Made Easy</span></div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="how.html">How It Works</a>
+      <a href="careers.html">Careers</a>
+      <a href="quote.html" class="nav-cta active">Get a Quote</a>
+    </div>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mob-menu" id="mobMenu">
+  <a href="index.html" onclick="closeMenu()">Home</a>
+  <a href="services.html" onclick="closeMenu()">Services</a>
+  <a href="about.html" onclick="closeMenu()">About</a>
+  <a href="how.html" onclick="closeMenu()">How It Works</a>
+  <a href="careers.html" onclick="closeMenu()">Careers</a>
+  <a href="contact.html" onclick="closeMenu()">Contact</a>
+  <a href="quote.html" class="mob-cta" onclick="closeMenu()">Get a Quote</a>
+</div>
+
+<main class="page-offset">
+  <section class="section quote-sec" style="padding-top:100px;padding-bottom:90px">
+    <div class="container">
+      <div class="quote-inner">
+        <div class="quote-head reveal">
+          <h2>Get a Free Quote</h2>
+          <p>Tell us about your move — we’ll get back to you quickly with clear pricing.</p>
+        </div>
+        <div class="qform reveal" id="qformWrap">
+          <form id="quoteForm" onsubmit="sendQuote(event)">
+            <div class="fgrid">
+              <div class="fg">
+                <label>Full Name *</label>
+                <input type="text" name="name" required placeholder="Your name">
+              </div>
+              <div class="fg">
+                <label>Phone *</label>
+                <input type="tel" name="phone" required placeholder="(613) 000-0000">
+              </div>
+              <div class="fg">
+                <label>Email *</label>
+                <input type="email" name="email" required placeholder="you@email.com">
+              </div>
+              <div class="fg">
+                <label>Moving Date *</label>
+                <input type="date" name="date" required>
+              </div>
+              <div class="fg">
+                <label>Preferred Time</label>
+                <select name="time">
+                  <option value="">Any time</option>
+                  <option>Morning (8–12)</option>
+                  <option>Afternoon (12–5)</option>
+                  <option>Evening (5–9)</option>
+                </select>
+              </div>
+              <div class="fg">
+                <label>Movers Needed</label>
+                <select name="movers">
+                  <option value="">Not sure</option>
+                  <option>1 mover</option>
+                  <option>2 movers</option>
+                  <option>3 movers</option>
+                  <option>4+ movers</option>
+                </select>
+              </div>
+              <div class="fg">
+                <label>From (address / area)</label>
+                <input type="text" name="from" placeholder="e.g. Westboro, Ottawa">
+              </div>
+              <div class="fg">
+                <label>To (address / area)</label>
+                <input type="text" name="to" placeholder="e.g. Hull, Gatineau">
+              </div>
+              <div class="fg">
+                <label>Property Type</label>
+                <select name="property">
+                  <option value="">Select</option>
+                  <option>Apartment</option>
+                  <option>Condo</option>
+                  <option>House</option>
+                  <option>Townhouse</option>
+                  <option>Office / Other</option>
+                </select>
+              </div>
+              <div class="fg">
+                <label>Approx. Rooms</label>
+                <select name="rooms">
+                  <option value="">Select</option>
+                  <option>Studio / 1</option>
+                  <option>2 rooms</option>
+                  <option>3 rooms</option>
+                  <option>4+ rooms</option>
+                </select>
+              </div>
+              <div class="fg fcol2">
+                <label>Services Needed</label>
+                <div class="pills">
+                  <label class="pill" onclick="togglePill(this)"><input type="checkbox" name="svc" value="Load & Unload"> Load & Unload</label>
+                  <label class="pill" onclick="togglePill(this)"><input type="checkbox" name="svc" value="Pack & Unpack"> Pack & Unpack</label>
+                  <label class="pill" onclick="togglePill(this)"><input type="checkbox" name="svc" value="Cleaning"> Cleaning</label>
+                  <label class="pill" onclick="togglePill(this)"><input type="checkbox" name="svc" value="Furniture Assembly"> Furniture Assembly</label>
+                  <label class="pill" onclick="togglePill(this)"><input type="checkbox" name="svc" value="Junk Removal"> Junk Removal</label>
+                  <label class="pill" onclick="togglePill(this)"><input type="checkbox" name="svc" value="Same-Day"> Same-Day</label>
+                </div>
+              </div>
+              <div class="fg fcol2">
+                <label>Details / Notes</label>
+                <textarea name="details" placeholder="Stairs, elevators, heavy items, special requests..."></textarea>
+              </div>
+            </div>
+            <button type="submit" class="qsubmit">Send Quote Request</button>
+          </form>
+        </div>
+        <div class="qsuccess" id="qSuccess">
+          <div style="font-size:48px;margin-bottom:12px">✓</div>
+          <h3>Request Sent</h3>
+          <p>Your email app should open with the quote details. If not, email us at <strong>quote@uptimemoving.com</strong> or call <strong>(613) 867-9988</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <img src="logo.jpg" alt="Uptime Moving">
+          <div class="footer-logo-text">
+            <div class="ft">UPTIME MOVING & CO.</div>
+            <div class="fs">Moving Made Easy.</div>
+          </div>
+        </div>
+        <p class="footer-tagline">Professional moving assistance in Ottawa, Gatineau & surrounding areas.</p>
+        <div class="footer-contacts">
+          <a href="tel:6138679988">📞 (613) 867-9988</a>
+          <a href="mailto:quote@uptimemoving.com">📋 quote@uptimemoving.com</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="services.html">Load & Unload</a>
+        <a href="services.html">Pack & Unpack</a>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <a href="contact.html">Mon–Sun 8 AM – 9 PM</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="fcopy">© 2026 Uptime Moving & Co. All rights reserved.</div>
+      <div class="flegal"><a href="#">Privacy Policy</a><a href="#">Terms & Conditions</a></div>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

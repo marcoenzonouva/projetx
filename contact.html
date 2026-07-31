@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Uptime Moving & Co. — Ottawa & Gatineau</title>
+<meta name="description" content="Contact Uptime Moving & Co. Call (613) 867-9988 or email info@uptimemoving.com.">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="logo.jpg" alt="Uptime Moving & Co.">
+      <div class="nav-logo-text">UPTIME MOVING<span>Moving Made Easy</span></div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="how.html">How It Works</a>
+      <a href="careers.html">Careers</a>
+      <a href="quote.html" class="nav-cta">Get a Quote</a>
+    </div>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mob-menu" id="mobMenu">
+  <a href="index.html" onclick="closeMenu()">Home</a>
+  <a href="services.html" onclick="closeMenu()">Services</a>
+  <a href="about.html" onclick="closeMenu()">About</a>
+  <a href="how.html" onclick="closeMenu()">How It Works</a>
+  <a href="careers.html" onclick="closeMenu()">Careers</a>
+  <a href="contact.html" onclick="closeMenu()">Contact</a>
+  <a href="quote.html" class="mob-cta" onclick="closeMenu()">Get a Quote</a>
+</div>
+
+<main class="page-offset">
+  <section class="page-hero">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>Questions, same-day help, or a custom job — we’re here seven days a week.</p>
+    </div>
+  </section>
+
+  <section class="section bg-cream">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="reveal from-left">
+          <div class="eyebrow" style="justify-content:flex-start">Get in Touch</div>
+          <h2>We’re Easy to Reach</h2>
+          <p style="font-size:14px;color:var(--gray);line-height:1.75;margin-bottom:28px">
+            Call or text for the fastest response. Prefer email? Use the form or write us directly.
+          </p>
+          <div class="cinfo-items">
+            <div class="cinfo-item">
+              <div class="cinfo-icon">📞</div>
+              <div>
+                <div class="cinfo-lbl">Phone</div>
+                <div class="cinfo-val"><a href="tel:6138679988" style="color:inherit;text-decoration:none">(613) 867-9988</a></div>
+              </div>
+            </div>
+            <div class="cinfo-item">
+              <div class="cinfo-icon">✉️</div>
+              <div>
+                <div class="cinfo-lbl">Email</div>
+                <div class="cinfo-val"><a href="mailto:info@uptimemoving.com" style="color:inherit;text-decoration:none">info@uptimemoving.com</a></div>
+              </div>
+            </div>
+            <div class="cinfo-item">
+              <div class="cinfo-icon">📋</div>
+              <div>
+                <div class="cinfo-lbl">Quotes</div>
+                <div class="cinfo-val"><a href="mailto:quote@uptimemoving.com" style="color:inherit;text-decoration:none">quote@uptimemoving.com</a></div>
+              </div>
+            </div>
+            <div class="cinfo-item">
+              <div class="cinfo-icon">🕐</div>
+              <div>
+                <div class="cinfo-lbl">Hours</div>
+                <div class="cinfo-val">Monday – Sunday · 8:00 AM – 9:00 PM</div>
+              </div>
+            </div>
+            <div class="cinfo-item">
+              <div class="cinfo-icon">📍</div>
+              <div>
+                <div class="cinfo-lbl">Service Area</div>
+                <div class="cinfo-val">Ottawa, Gatineau & surrounding areas</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="cform-box reveal from-right">
+          <h3>Send a Message</h3>
+          <div class="cform">
+            <input type="text" id="cname" placeholder="Your Name">
+            <input type="email" id="cemail" placeholder="Your Email">
+            <input type="tel" id="cphone" placeholder="Your Phone">
+            <textarea id="cmsg" placeholder="How can we help you?"></textarea>
+            <button type="button" class="qsubmit" onclick="sendContact()">Send Message</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <img src="logo.jpg" alt="Uptime Moving">
+          <div class="footer-logo-text">
+            <div class="ft">UPTIME MOVING & CO.</div>
+            <div class="fs">Moving Made Easy.</div>
+          </div>
+        </div>
+        <p class="footer-tagline">Professional moving assistance in Ottawa, Gatineau & surrounding areas.</p>
+        <div class="footer-contacts">
+          <a href="tel:6138679988">📞 (613) 867-9988</a>
+          <a href="mailto:info@uptimemoving.com">✉️ info@uptimemoving.com</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="quote.html">Get a Quote</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="services.html">Load & Unload</a>
+        <a href="services.html">Pack & Unpack</a>
+      </div>
+      <div class="footer-col">
+        <h4>Area</h4>
+        <a href="contact.html">Ottawa</a>
+        <a href="contact.html">Gatineau</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="fcopy">© 2026 Uptime Moving & Co. All rights reserved.</div>
+      <div class="flegal"><a href="#">Privacy Policy</a><a href="#">Terms & Conditions</a></div>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
